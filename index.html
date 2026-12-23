@@ -2,10 +2,107 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title></title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Billy Poydar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@200;400;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: "Geist", Helvetica, Arial, sans-serif;
+      color: #222;
+      background: #fff;
+    }
+
+    main {
+      min-height: 100vh;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      text-align: center;
+    }
+
+    .title { position: relative; }
+
+    .title {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .below {
+      margin-top: 20px;
+      width: min(30rem, 100vw - 48px);
+      font-weight: 200;
+      font-size: 1rem;
+      line-height: 1.35;
+    }
+
+    a.portfolio {
+      display: inline-block;
+      margin-top: 20px;
+      font-size: 1rem;
+      font-weight: 400;
+      text-decoration: none;
+      text-transform: uppercase;
+    }
+
+    .portfolio svg { margin-left: 4px; vertical-align: 0; }
+
+    h1 {
+      --size: clamp(2rem, 4.5vw, 4.5rem);
+      font-size: var(--size);
+      font-weight: 700;
+      line-height: 1;
+      text-transform: uppercase;
+      white-space: nowrap;
+      color: #fff;
+      background: #4263b2;
+      padding: 0.23em 0.52em;
+    }
+
+    address {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      column-gap: 0.6em;
+      padding: 0
+        calc(16px + env(safe-area-inset-right))
+        calc(24px + env(safe-area-inset-bottom))
+        calc(16px + env(safe-area-inset-left));
+      text-align: center;
+      font-style: normal;
+      font-weight: 200;
+      font-size: clamp(0.875rem, 3.8vw, 1rem);
+      line-height: 1.6;
+    }
+
+    a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+  </style>
 </head>
 <body>
-  <h1>Billy Poydar</h1>
+  <main>
+    <div class="title">
+      <h1>Billy Poydar</h1>
+      <div class="below">
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
+        <a class="portfolio" href="#">Portfolio <svg aria-hidden="true" viewBox="0 0 22 10" width="22" height="10" fill="none" stroke="currentColor" stroke-width="1.25"><path d="M0 5h21M17 1l4 4-4 4"/></svg></a>
+      </div>
+    </div>
+  </main>
+  <address>
+    <a href="mailto:williampoydar@gmail.com">williampoydar@gmail.com</a>
+    <span aria-hidden="true">|</span>
+    <a href="https://www.linkedin.com/in/billy-poydar-751334318/">LinkedIn</a>
+    <span aria-hidden="true">|</span>
+    <a href="https://www.instagram.com/billypoydarsportfolio/">Instagram</a>
+  </address>
 </body>
 </html>
