@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Spliced Object | Billy Poydar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@200;400;900&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: "Geist", Helvetica, Arial, sans-serif;
+      color: #222;
+      background: #fff;
+      padding:
+        0 calc(24px + env(safe-area-inset-right))
+        calc(24px + env(safe-area-inset-bottom)) calc(24px + env(safe-area-inset-left));
+    }
+    a { color: #000; text-decoration: none; }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: #fff;
+      border-bottom: 0.5px solid transparent;
+      /* reach past the page margins so the line runs edge to edge */
+      margin:
+        0 calc(-24px - env(safe-area-inset-right)) 0
+        calc(-24px - env(safe-area-inset-left));
+      padding:
+        calc(24px + env(safe-area-inset-top)) 24px 16px
+        calc(24px + env(safe-area-inset-left));
+      font-size: clamp(1.75rem, 2.5vw, 2rem); font-weight: 900; line-height: 1; text-transform: uppercase;
+    }
+    header.scrolled { border-bottom-color: #000; }
+    main { font-weight: 200; line-height: 1.35; }
+    h1 { font-size: 1.5rem; font-weight: 400; }
+    .title-row { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; }
+    /* as tall as one line of the title, so the arrow centres on it */
+    .back { display: flex; align-items: center; flex: none; height: 2.025rem; color: #222; }
+    .text { max-width: 30rem; margin-top: 16px; }
+    img { display: block; max-width: 100%; height: auto; margin-top: 32px; border: 0.5px solid #000; }
+  </style>
+</head>
+<body>
+  <header><a href="../index.html">Billy Poydar</a></header>
+  <main>
+    <div class="title-row">
+      <h1>Spliced Object</h1>
+      <a class="back" href="../index.html" aria-label="Back to all projects"><svg viewBox="0 0 24 16" width="24" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M23 8H2M9 1L2 8l7 7"/></svg></a>
+    </div>
+    <p>Fall 2025</p>
+    <p class="text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+    <img src="../images/spliced-object.webp" width="1600" height="1600" alt="Top view of a blue model with a black wire object">
+  </main>
+  <script>
+    const header = document.querySelector('header');
+    const mark = () => header.classList.toggle('scrolled', window.scrollY > 0);
+    addEventListener('scroll', mark, { passive: true });
+    mark();
+  </script>
+</body>
+</html>
